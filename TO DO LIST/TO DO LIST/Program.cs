@@ -1,5 +1,10 @@
 ﻿List<string> TASKS = new List<string>();
 
+if (File.Exists("TaskSaveFile.txt"))
+{
+    TASKS.AddRange(File.ReadAllLines("TaskSaveFile.txt"));
+}
+
 while (true)
 {
     Console.WriteLine("1 to add a task , 2 to view tasks , 3 to remove a task");
